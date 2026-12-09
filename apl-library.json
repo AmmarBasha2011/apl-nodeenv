@@ -1,20 +1,20 @@
 {
-  "name": "nodeenv",
-  "package": "nodeenv",
-  "version": "1.0.0",
-  "title": "مكتبة nodeenv — مكتبة nodeenv للغة APL للغة APL",
-  "description": "مكتبة nodeenv للغة APL. كلمات عربية للغة APL تلف حزمة nodeenv.",
-  "entry": "nodeenv_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nodeenv"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nodeenv"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nodeenv"
+ "name": "nodeenv",
+ "package": "nodeenv",
+ "version": "1.0.0",
+ "title": "مكتبة nodeenv للغة APL",
+ "description": "مكتبة nodeenv للغة APL. كلمات عربية للغة APL تلف حزمة nodeenv.",
+ "entry": "nodeenv_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nodeenv"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nodeenv"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nodeenv"
 }
