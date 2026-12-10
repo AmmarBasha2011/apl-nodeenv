@@ -3,7 +3,7 @@
  "package": "nodeenv",
  "version": "1.0.0",
  "title": "مكتبة nodeenv للغة APL",
- "description": "مكتبة nodeenv للغة APL. كلمات عربية للغة APL تلف حزمة nodeenv.",
+ "description": "بناء بيئة Node.js معزولة بأسماء عربية: الإنشاء والإعدادات والحذف.",
  "entry": "nodeenv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
